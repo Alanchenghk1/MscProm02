@@ -1,0 +1,5 @@
+Metric,Test,P_Value
+Safety Compliance,McNemar,3e-06
+Dining Capacity Match,McNemar,0.000874
+Schedule Overrun (Non-Extreme),Wilcoxon Signed-Rank,0.011719
+Nearby Bike Parking Slots,Wilcoxon Signed-Rank,7e-06

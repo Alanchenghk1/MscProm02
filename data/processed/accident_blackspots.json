@@ -1,0 +1,122 @@
+[
+  {
+    "blackspot_id": "BLK_01",
+    "segment_id": "SEG_01",
+    "location_name": "Tai Wai MTR Exit A / Chik Wan Street Subway Ramp",
+    "lat": 22.3742,
+    "lon": 114.1801,
+    "hazard_type": "Steep subway ramp & high weekend crowd congestion",
+    "severity": "MODERATE",
+    "rider_advisory": "Dismount and push on the ramp; watch for opposing family bikes."
+  },
+  {
+    "blackspot_id": "BLK_02",
+    "segment_id": "SEG_01",
+    "location_name": "Sha Tin Park Banyan Bridge Underpass Bend",
+    "lat": 22.3814,
+    "lon": 114.1904,
+    "hazard_type": "Sharp 90-degree blind curve with narrow clearance",
+    "severity": "HIGH",
+    "rider_advisory": "Slow to under 10 km/h and keep strictly left before entering the bend."
+  },
+  {
+    "blackspot_id": "BLK_03",
+    "segment_id": "SEG_02",
+    "location_name": "Shek Mun / A Kung Kok Pedestrian Crossing",
+    "lat": 22.4005,
+    "lon": 114.2128,
+    "hazard_type": "Frequent pedestrian-cyclist crossing & uneven kerb",
+    "severity": "MODERATE",
+    "rider_advisory": "Yield to pedestrians and dismount at signalised road crossings."
+  },
+  {
+    "blackspot_id": "BLK_08",
+    "segment_id": "SEG_06",
+    "location_name": "Wu Kai Sha Pier Shared Promenade Junction",
+    "lat": 22.4302,
+    "lon": 114.2425,
+    "hazard_type": "Sunset photography crowds & children crossing track",
+    "severity": "MODERATE",
+    "rider_advisory": "Ring bell early and keep cruising speed below 12 km/h near the pier."
+  },
+  {
+    "blackspot_id": "BLK_04",
+    "segment_id": "SEG_03",
+    "location_name": "University Station / Tolo Highway Underpass Slope",
+    "lat": 22.4138,
+    "lon": 114.2115,
+    "hazard_type": "Fast downhill merge into narrow tunnel exit",
+    "severity": "HIGH",
+    "rider_advisory": "Feather brakes early before descending; avoid overtaking inside the tunnel."
+  },
+  {
+    "blackspot_id": "BLK_05",
+    "segment_id": "SEG_04",
+    "location_name": "Yuen Chau Tsai Roundabout & Subway Complex",
+    "lat": 22.445,
+    "lon": 114.1768,
+    "hazard_type": "Multi-directional track merge with steep subway transitions",
+    "severity": "HIGH",
+    "rider_advisory": "Check signage carefully and dismount on slippery wet slopes."
+  },
+  {
+    "blackspot_id": "BLK_06",
+    "segment_id": "SEG_05",
+    "location_name": "Ting Kok Road Undulating Slopes (Shuen Wan - Lo Tsz Tin)",
+    "lat": 22.4698,
+    "lon": 114.2185,
+    "hazard_type": "Repeated blind crests, downhill acceleration & village vehicle exits",
+    "severity": "EXTREME",
+    "rider_advisory": "Control speed on every descent and stop fully at village road junctions."
+  },
+  {
+    "blackspot_id": "BLK_07",
+    "segment_id": "SEG_05",
+    "location_name": "Tai Mei Tuk Main Dam Entrance",
+    "lat": 22.472,
+    "lon": 114.2368,
+    "hazard_type": "Strong open-water crosswinds & heavy pedestrian foot traffic",
+    "severity": "HIGH",
+    "rider_advisory": "Hold handlebars firmly against side gusts and ring bell near families."
+  },
+  {
+    "blackspot_id": "BLK_09",
+    "segment_id": "SEG_07",
+    "location_name": "Plover Cove Main Dam Midpoint (Unshaded Reservoir Wall)",
+    "lat": 22.466,
+    "lon": 114.2448,
+    "hazard_type": "Zero windbreak crosswinds, kite strings & intense UV exposure",
+    "severity": "HIGH",
+    "rider_advisory": "Watch for sudden crosswind gusts and kite flyers along the dam parapet."
+  },
+  {
+    "blackspot_id": "BLK_10",
+    "segment_id": "SEG_08",
+    "location_name": "Kwong Fuk Footbridge & Po Heung Street Crossing",
+    "lat": 22.4508,
+    "lon": 114.1712,
+    "hazard_type": "Busy town-centre footbridge approach & signalised crossings",
+    "severity": "MODERATE",
+    "rider_advisory": "Dismount at crowded crossings and stay alert for shoppers stepping out."
+  },
+  {
+    "blackspot_id": "BLK_11",
+    "segment_id": "SEG_09",
+    "location_name": "Kau Lung Hang & Hong Lok Yuen Slope Descent",
+    "lat": 22.4748,
+    "lon": 114.1532,
+    "hazard_type": "Sustained downhill gradient with narrow curved barriers",
+    "severity": "HIGH",
+    "rider_advisory": "Modulate both brakes smoothly and avoid high speed through bollards."
+  },
+  {
+    "blackspot_id": "BLK_12",
+    "segment_id": "SEG_09",
+    "location_name": "Fanling Pak Wo Road Junction & Subway Ramp",
+    "lat": 22.4918,
+    "lon": 114.1392,
+    "hazard_type": "Frequent commuter traffic & sharp subway entrance turns",
+    "severity": "MODERATE",
+    "rider_advisory": "Slow down well before subway ramps and obey cyclist traffic lights."
+  }
+]

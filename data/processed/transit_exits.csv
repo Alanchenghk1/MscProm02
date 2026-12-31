@@ -1,0 +1,15 @@
+transit_id,hub_id,stop_name,mode,routes,destinations,walk_minutes,lat,lon,bike_return_nearby
+TR_ST_01,ST_HUB,Sha Tin MTR Station & New Town Plaza Bus Terminus,MTR,"['East Rail Line', 'KMB 49X', 'KMB 81', 'KMB 170']","Kowloon Tong, Tsuen Wan, Mong Kok, Hong Kong Island",6,22.3822,114.1881,True
+TR_MOS_01,MOS_HUB,Ma On Shan MTR Station & Town Centre Bus Terminus,MTR,"['Tuen Ma Line', 'KMB 40X', 'KMB 85M', 'KMB 681']","Kai Tak, Diamond Hill, Kwai Chung, Central",5,22.4248,114.2319,True
+TR_WKS_01,WKS_HUB,Wu Kai Sha MTR Station & Public Transport Interchange,MTR,"['Tuen Ma Line', 'KMB 40X', 'KMB 89D', 'KMB 99']","Sha Tin, Kwun Tong, Sai Kung, Kowloon",6,22.429,114.2439,True
+TR_WKS_02,WKS_HUB,Wu Kai Sha Village Bus Stop (Yiu Sha Road),BUS,"['KMB 87E', 'KMB 99R', 'GMB 807B']","Ma On Shan, University MTR, Tsim Sha Tsui",4,22.4309,114.2455,True
+TR_SP_01,SP_HUB,Hong Kong Science Park Bus Stop (Chong San Road),BUS,"['KMB 272K', 'KMB 272A', 'KMB 43P', 'KMB 74D']","University MTR (8 min), Sha Tin, Tsuen Wan, Kwun Tong",3,22.4258,114.2111,True
+TR_SP_02,SP_HUB,Science Park Phase 2 Green Minibus Stand,MINIBUS,"['GMB 27', 'GMB 27A']",Sha Tin MTR Station (Direct Express),4,22.4272,114.2096,True
+TR_TP_01,TP_HUB,Tai Po Waterfront Park Bus Stop (Tai Po Tai Wo Road),BUS,"['KMB 72A', 'KMB 73', 'KMB 75K', 'KMB 275R']","Tai Po Market MTR, Tai Wai, Fanling",5,22.4526,114.1782,True
+TR_TP_02,TP_HUB,Tai Po Centre Bus Terminus,BUS,"['KMB 74X', 'KMB 72X', 'KMB 307']","Kwun Tong, Mong Kok, Central & Causeway Bay",9,22.4519,114.1712,True
+TR_TPM_01,TPM_HUB,Tai Po Market MTR Station & Bus Terminus,MTR,"['East Rail Line', 'KMB 71K', 'KMB 74A', 'KMB 272P']","Admiralty, Kowloon Tong, Sha Tin, Kwai Chung",7,22.4446,114.1704,True
+TR_TPM_02,TPM_HUB,Tai Po Complex / Heung Sze Wui Street Minibus Stand,MINIBUS,"['GMB 20A', 'GMB 20B', 'GMB 20C']","Tai Po Market MTR, Tai Mei Tuk, Nethersole Hospital",3,22.448,114.1662,True
+TR_TMT_01,TMT_HUB,Tai Mei Tuk Bus Terminus,BUS,"['KMB 75K', 'KMB 275R (Sun/PH)']",Tai Po Market MTR Station (25-30 min),2,22.473,114.2371,True
+TR_TMT_02,TMT_HUB,Tai Mei Tuk Green Minibus Terminus,MINIBUS,['GMB 20C'],Tai Po Market MTR Station (Frequent departures),2,22.4732,114.2366,True
+TR_DAM_01,DAM_HUB,Tai Mei Tuk Public Transport Terminus (Return via Dam),BUS,"['KMB 75K', 'KMB 275R', 'GMB 20C']",Tai Po Market MTR Station (Return bikes at Tai Mei Tuk),8,22.4728,114.2373,True
+TR_SS_01,SS_HUB,Sheung Shui MTR Station & Landmark North Bus Terminus,MTR,"['East Rail Line', 'KMB 277E', 'KMB 278X', 'KMB 373']","Kowloon Tong, Tsuen Wan, Kwun Tong, Central",4,22.5011,114.1278,True

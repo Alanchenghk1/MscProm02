@@ -1,0 +1,54 @@
+[
+  {
+    "station_name": "Sha Tin",
+    "recorded_at": "2026-12-30T08:26:23.575066Z",
+    "temperature_c": 21.0,
+    "humidity_pct": 81.0,
+    "rainfall_mm": 0.0,
+    "uv_index": 2.0,
+    "mean_wind_kmh": 8.0,
+    "max_gust_kmh": 16.0,
+    "wind_direction": "Southeast",
+    "active_warnings": [],
+    "is_live_data": true
+  },
+  {
+    "station_name": "Tai Po",
+    "recorded_at": "2026-12-30T08:26:23.575066Z",
+    "temperature_c": 20.0,
+    "humidity_pct": 81.0,
+    "rainfall_mm": 0.0,
+    "uv_index": 2.0,
+    "mean_wind_kmh": 8.0,
+    "max_gust_kmh": 16.0,
+    "wind_direction": "Southeast",
+    "active_warnings": [],
+    "is_live_data": true
+  },
+  {
+    "station_name": "Tai Mei Tuk",
+    "recorded_at": "2026-12-30T08:26:23.575066Z",
+    "temperature_c": 19.0,
+    "humidity_pct": 81.0,
+    "rainfall_mm": 0.0,
+    "uv_index": 2.0,
+    "mean_wind_kmh": 10.0,
+    "max_gust_kmh": 12.0,
+    "wind_direction": "East",
+    "active_warnings": [],
+    "is_live_data": true
+  },
+  {
+    "station_name": "Sheung Shui",
+    "recorded_at": "2026-12-30T08:26:23.575066Z",
+    "temperature_c": 21.0,
+    "humidity_pct": 81.0,
+    "rainfall_mm": 0.0,
+    "uv_index": 2.0,
+    "mean_wind_kmh": 14.0,
+    "max_gust_kmh": 24.0,
+    "wind_direction": "East",
+    "active_warnings": [],
+    "is_live_data": true
+  }
+]

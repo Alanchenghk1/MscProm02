@@ -1,0 +1,5 @@
+station_name,recorded_at,temperature_c,humidity_pct,rainfall_mm,uv_index,mean_wind_kmh,max_gust_kmh,wind_direction,active_warnings,is_live_data
+Sha Tin,2026-12-30T08:26:23.575066Z,21.0,81.0,0.0,2.0,8.0,16.0,Southeast,[],True
+Tai Po,2026-12-30T08:26:23.575066Z,20.0,81.0,0.0,2.0,8.0,16.0,Southeast,[],True
+Tai Mei Tuk,2026-12-30T08:26:23.575066Z,19.0,81.0,0.0,2.0,10.0,12.0,East,[],True
+Sheung Shui,2026-12-30T08:26:23.575066Z,21.0,81.0,0.0,2.0,14.0,24.0,East,[],True

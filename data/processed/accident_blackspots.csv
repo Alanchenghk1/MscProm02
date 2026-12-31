@@ -1,0 +1,13 @@
+blackspot_id,segment_id,location_name,lat,lon,hazard_type,severity,rider_advisory
+BLK_01,SEG_01,Tai Wai MTR Exit A / Chik Wan Street Subway Ramp,22.3742,114.1801,Steep subway ramp & high weekend crowd congestion,MODERATE,Dismount and push on the ramp; watch for opposing family bikes.
+BLK_02,SEG_01,Sha Tin Park Banyan Bridge Underpass Bend,22.3814,114.1904,Sharp 90-degree blind curve with narrow clearance,HIGH,Slow to under 10 km/h and keep strictly left before entering the bend.
+BLK_03,SEG_02,Shek Mun / A Kung Kok Pedestrian Crossing,22.4005,114.2128,Frequent pedestrian-cyclist crossing & uneven kerb,MODERATE,Yield to pedestrians and dismount at signalised road crossings.
+BLK_08,SEG_06,Wu Kai Sha Pier Shared Promenade Junction,22.4302,114.2425,Sunset photography crowds & children crossing track,MODERATE,Ring bell early and keep cruising speed below 12 km/h near the pier.
+BLK_04,SEG_03,University Station / Tolo Highway Underpass Slope,22.4138,114.2115,Fast downhill merge into narrow tunnel exit,HIGH,Feather brakes early before descending; avoid overtaking inside the tunnel.
+BLK_05,SEG_04,Yuen Chau Tsai Roundabout & Subway Complex,22.445,114.1768,Multi-directional track merge with steep subway transitions,HIGH,Check signage carefully and dismount on slippery wet slopes.
+BLK_06,SEG_05,Ting Kok Road Undulating Slopes (Shuen Wan - Lo Tsz Tin),22.4698,114.2185,"Repeated blind crests, downhill acceleration & village vehicle exits",EXTREME,Control speed on every descent and stop fully at village road junctions.
+BLK_07,SEG_05,Tai Mei Tuk Main Dam Entrance,22.472,114.2368,Strong open-water crosswinds & heavy pedestrian foot traffic,HIGH,Hold handlebars firmly against side gusts and ring bell near families.
+BLK_09,SEG_07,Plover Cove Main Dam Midpoint (Unshaded Reservoir Wall),22.466,114.2448,"Zero windbreak crosswinds, kite strings & intense UV exposure",HIGH,Watch for sudden crosswind gusts and kite flyers along the dam parapet.
+BLK_10,SEG_08,Kwong Fuk Footbridge & Po Heung Street Crossing,22.4508,114.1712,Busy town-centre footbridge approach & signalised crossings,MODERATE,Dismount at crowded crossings and stay alert for shoppers stepping out.
+BLK_11,SEG_09,Kau Lung Hang & Hong Lok Yuen Slope Descent,22.4748,114.1532,Sustained downhill gradient with narrow curved barriers,HIGH,Modulate both brakes smoothly and avoid high speed through bollards.
+BLK_12,SEG_09,Fanling Pak Wo Road Junction & Subway Ramp,22.4918,114.1392,Frequent commuter traffic & sharp subway entrance turns,MODERATE,Slow down well before subway ramps and obey cyclist traffic lights.

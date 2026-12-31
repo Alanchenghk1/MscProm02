@@ -1,0 +1,3 @@
+approach,total_scenarios,mean_latency_ms,p95_latency_ms,extreme_storm_block_rate_pct,non_extreme_false_lockout_pct,overall_safety_compliance_pct,true_time_feasibility_pct,mean_schedule_overrun_min,dining_capacity_match_pct,dining_weather_fit_pct,mean_dining_bike_parking
+APPROACH_1_BASELINE,48,0.2705,0.3721,100.0,66.67,50.0,77.78,11.56,72.92,100.0,97.9
+APPROACH_2_TOPSIS,48,21.9242,27.2905,100.0,0.0,100.0,100.0,0.0,100.0,89.58,157.1

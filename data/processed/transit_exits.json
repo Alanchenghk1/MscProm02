@@ -1,0 +1,229 @@
+[
+  {
+    "transit_id": "TR_ST_01",
+    "hub_id": "ST_HUB",
+    "stop_name": "Sha Tin MTR Station & New Town Plaza Bus Terminus",
+    "mode": "MTR",
+    "routes": [
+      "East Rail Line",
+      "KMB 49X",
+      "KMB 81",
+      "KMB 170"
+    ],
+    "destinations": "Kowloon Tong, Tsuen Wan, Mong Kok, Hong Kong Island",
+    "walk_minutes": 6,
+    "lat": 22.3822,
+    "lon": 114.1881,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_MOS_01",
+    "hub_id": "MOS_HUB",
+    "stop_name": "Ma On Shan MTR Station & Town Centre Bus Terminus",
+    "mode": "MTR",
+    "routes": [
+      "Tuen Ma Line",
+      "KMB 40X",
+      "KMB 85M",
+      "KMB 681"
+    ],
+    "destinations": "Kai Tak, Diamond Hill, Kwai Chung, Central",
+    "walk_minutes": 5,
+    "lat": 22.4248,
+    "lon": 114.2319,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_WKS_01",
+    "hub_id": "WKS_HUB",
+    "stop_name": "Wu Kai Sha MTR Station & Public Transport Interchange",
+    "mode": "MTR",
+    "routes": [
+      "Tuen Ma Line",
+      "KMB 40X",
+      "KMB 89D",
+      "KMB 99"
+    ],
+    "destinations": "Sha Tin, Kwun Tong, Sai Kung, Kowloon",
+    "walk_minutes": 6,
+    "lat": 22.429,
+    "lon": 114.2439,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_WKS_02",
+    "hub_id": "WKS_HUB",
+    "stop_name": "Wu Kai Sha Village Bus Stop (Yiu Sha Road)",
+    "mode": "BUS",
+    "routes": [
+      "KMB 87E",
+      "KMB 99R",
+      "GMB 807B"
+    ],
+    "destinations": "Ma On Shan, University MTR, Tsim Sha Tsui",
+    "walk_minutes": 4,
+    "lat": 22.4309,
+    "lon": 114.2455,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_SP_01",
+    "hub_id": "SP_HUB",
+    "stop_name": "Hong Kong Science Park Bus Stop (Chong San Road)",
+    "mode": "BUS",
+    "routes": [
+      "KMB 272K",
+      "KMB 272A",
+      "KMB 43P",
+      "KMB 74D"
+    ],
+    "destinations": "University MTR (8 min), Sha Tin, Tsuen Wan, Kwun Tong",
+    "walk_minutes": 3,
+    "lat": 22.4258,
+    "lon": 114.2111,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_SP_02",
+    "hub_id": "SP_HUB",
+    "stop_name": "Science Park Phase 2 Green Minibus Stand",
+    "mode": "MINIBUS",
+    "routes": [
+      "GMB 27",
+      "GMB 27A"
+    ],
+    "destinations": "Sha Tin MTR Station (Direct Express)",
+    "walk_minutes": 4,
+    "lat": 22.4272,
+    "lon": 114.2096,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TP_01",
+    "hub_id": "TP_HUB",
+    "stop_name": "Tai Po Waterfront Park Bus Stop (Tai Po Tai Wo Road)",
+    "mode": "BUS",
+    "routes": [
+      "KMB 72A",
+      "KMB 73",
+      "KMB 75K",
+      "KMB 275R"
+    ],
+    "destinations": "Tai Po Market MTR, Tai Wai, Fanling",
+    "walk_minutes": 5,
+    "lat": 22.4526,
+    "lon": 114.1782,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TP_02",
+    "hub_id": "TP_HUB",
+    "stop_name": "Tai Po Centre Bus Terminus",
+    "mode": "BUS",
+    "routes": [
+      "KMB 74X",
+      "KMB 72X",
+      "KMB 307"
+    ],
+    "destinations": "Kwun Tong, Mong Kok, Central & Causeway Bay",
+    "walk_minutes": 9,
+    "lat": 22.4519,
+    "lon": 114.1712,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TPM_01",
+    "hub_id": "TPM_HUB",
+    "stop_name": "Tai Po Market MTR Station & Bus Terminus",
+    "mode": "MTR",
+    "routes": [
+      "East Rail Line",
+      "KMB 71K",
+      "KMB 74A",
+      "KMB 272P"
+    ],
+    "destinations": "Admiralty, Kowloon Tong, Sha Tin, Kwai Chung",
+    "walk_minutes": 7,
+    "lat": 22.4446,
+    "lon": 114.1704,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TPM_02",
+    "hub_id": "TPM_HUB",
+    "stop_name": "Tai Po Complex / Heung Sze Wui Street Minibus Stand",
+    "mode": "MINIBUS",
+    "routes": [
+      "GMB 20A",
+      "GMB 20B",
+      "GMB 20C"
+    ],
+    "destinations": "Tai Po Market MTR, Tai Mei Tuk, Nethersole Hospital",
+    "walk_minutes": 3,
+    "lat": 22.448,
+    "lon": 114.1662,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TMT_01",
+    "hub_id": "TMT_HUB",
+    "stop_name": "Tai Mei Tuk Bus Terminus",
+    "mode": "BUS",
+    "routes": [
+      "KMB 75K",
+      "KMB 275R (Sun/PH)"
+    ],
+    "destinations": "Tai Po Market MTR Station (25-30 min)",
+    "walk_minutes": 2,
+    "lat": 22.473,
+    "lon": 114.2371,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_TMT_02",
+    "hub_id": "TMT_HUB",
+    "stop_name": "Tai Mei Tuk Green Minibus Terminus",
+    "mode": "MINIBUS",
+    "routes": [
+      "GMB 20C"
+    ],
+    "destinations": "Tai Po Market MTR Station (Frequent departures)",
+    "walk_minutes": 2,
+    "lat": 22.4732,
+    "lon": 114.2366,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_DAM_01",
+    "hub_id": "DAM_HUB",
+    "stop_name": "Tai Mei Tuk Public Transport Terminus (Return via Dam)",
+    "mode": "BUS",
+    "routes": [
+      "KMB 75K",
+      "KMB 275R",
+      "GMB 20C"
+    ],
+    "destinations": "Tai Po Market MTR Station (Return bikes at Tai Mei Tuk)",
+    "walk_minutes": 8,
+    "lat": 22.4728,
+    "lon": 114.2373,
+    "bike_return_nearby": true
+  },
+  {
+    "transit_id": "TR_SS_01",
+    "hub_id": "SS_HUB",
+    "stop_name": "Sheung Shui MTR Station & Landmark North Bus Terminus",
+    "mode": "MTR",
+    "routes": [
+      "East Rail Line",
+      "KMB 277E",
+      "KMB 278X",
+      "KMB 373"
+    ],
+    "destinations": "Kowloon Tong, Tsuen Wan, Kwun Tong, Central",
+    "walk_minutes": 4,
+    "lat": 22.5011,
+    "lon": 114.1278,
+    "bike_return_nearby": true
+  }
+]
